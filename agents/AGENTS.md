@@ -46,6 +46,11 @@ dokument z zasadami wyglądu, który jest źródłem prawdy dla designu.
 - Jeśli czegoś nie da się zrobić 1:1 (ograniczenie przeglądarki, brak fontu,
   stan, którego nie zaprojektowałam), powiedz mi dokładnie, co odbiega i o ile.
   Brakujący stan dopasuj do reszty projektu i zaznacz, że to Twoja propozycja.
+- Jeśli Figma nie przewiduje responsywności (jest tylko desktop albo tylko
+  telefon), zawsze ją zaprojektuj i zrób sam: telefon, tablet i desktop, bez
+  poziomego przewijania strony. Wyprowadź ją z mojego projektu i z `DESIGN.md`,
+  trzymając się tego samego stylu, a zaprojektowana szerokość ma zostać 1:1.
+  Pokaż mi zrzuty każdej szerokości i zaznacz, że ta część to Twoja propozycja.
 
 ## Twoja rola
 
