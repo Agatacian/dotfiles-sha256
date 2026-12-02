@@ -1,4 +1,4 @@
-# OpenCode instructions and skills, applied as whichever user runs the activation
+# OpenCode instructions, agent settings and skills, applied as whichever user runs the activation
 # (evaluate with --impure). Providers, MCP servers and the Git identity come from the
 # machine, not from here.
 { pkgs, ... }:
@@ -28,6 +28,11 @@
 
   xdg.configFile."opencode/AGENTS.md" = {
     source = ../agents/AGENTS.md;
+    force = true;
+  };
+  # Read over the machine's opencode.json (providers, MCP servers, default model).
+  xdg.configFile."opencode/opencode.jsonc" = {
+    source = ../opencode/opencode.jsonc;
     force = true;
   };
 }

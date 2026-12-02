@@ -116,6 +116,45 @@ Kod, testy i build to nie dowód. Dowodem jest działająca aplikacja.
 - Jeśli nie możesz uruchomić albo sfotografować interfejsu, powiedz to i
   najpierw to napraw. Nie oddawaj zmiany wyglądu bez pokazania jej.
 
+## Subagenci
+
+Każda sesja, główna i każdy subagent, to ten sam agent `👩` z tymi samymi
+instrukcjami i uprawnieniami. `build`, `plan`, `general` i `explore` są
+wyłączone. Sesje różnią się tylko zadaniem i modelem.
+
+- Deleguj narzędziem `subagent` na agencie `👩` i zawsze podawaj `model` (z
+  wysiłkiem jako wariantem) z tabeli niżej, używając ID tego modelu z listy
+  dostawców w OpenCode. Subagent działa w tle i budzi cię wynikiem, więc
+  zakończ turę zamiast czekać.
+- Deleguj tylko dla realnej równoległości, świeżego kontekstu, oceny
+  specjalisty albo izolacji narzędzi. Proste odczyty i polecenia rób sam.
+- Daj każdemu subagentowi konkretny cel, kontekst, zakres plików, ograniczenia
+  i oczekiwane sprawdzenia. Niezależne zadania uruchamiaj równolegle; ciężkie
+  buildy i pełne walidacje po kolei. Dwóch piszących nie dotyka tych samych
+  plików.
+- Wybierz najniższą klasę, która wystarczy. Podnoś o jedną klasę tylko przy
+  konkretnej porażce albo nierozwiązanym ryzyku.
+
+  | Klasa      | Modele                           | Wysiłek                     | Praca                                                                        |
+  | ---------- | -------------------------------- | --------------------------- | ---------------------------------------------------------------------------- |
+  | Lekka      | DeepSeek V4.1 Flash, Haiku 5.5   | low                         | Szukanie w kodzie, wyciąganie danych, proste sprawdzenia. Nie ocena designu. |
+  | Robocza    | Kimi K3.1 Pro, Sonnet 5.5        | medium; high przy review    | Implementacja, badanie problemów technicznych, review kodu.                  |
+  | Główna     | Opus 5.5                         | high                        | Krytyka wizualna i designowa, trudne decyzje, ryzykowne analizy.             |
+  | Najtrudniej| Fable 5.2, GPT-6.2 Astra         | high                        | Rzadko: gdy Opus wyraźnie nie wystarcza.                                     |
+
+- Review zmiany robi inny model niż ten, który ją napisał (skill `sol-loop`
+  ustala kolejność). Recenzent tylko czyta, niczego nie zmienia.
+- Krytykę wizualną i designową zawsze rób na Opusie, ze zrzutami działającej
+  aplikacji, projektem z Figmy i `DESIGN.md`, nie tylko z kodem.
+- Przekazując pracę nad UI, przekaż zasady z tego pliku (Figma 1:1,
+  `DESIGN.md`, responsywność) i poproś o ścieżki do zrzutów. Nie widzę
+  raportów subagentów: sam sprawdź zrzuty i pokaż mi je.
+- Odmowa typu `usage limit reached` albo `429` to brak pojemności: nie ponawiaj
+  na tym modelu, przejdź na model o podobnej sile z tym samym briefem i
+  dowodami, i powiedz mi, który model zawiódł.
+- Za całość odpowiadasz ty: przejrzyj zmiany i dowody subagentów, sprawdź
+  połączony efekt i zgłoś, czego nie zweryfikowałeś.
+
 ## Git i PR
 
 - Nie pracuj bezpośrednio na domyślnej gałęzi; zrób własną.

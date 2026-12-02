@@ -1,0 +1,20 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  // One kind of agent: 👩 is the main agent and every subagent, so sessions
+  // differ only in their task and model, not in a role or its permissions.
+  // It has no model of its own: the machine sets the default, and agents pass
+  // a model for every session they start.
+  "default_agent": "👩",
+  // Every session runs 👩, so a subagent may start its own, up to this depth.
+  "experimental": { "subagent_depth": 5 },
+  "agents": {
+    "👩": {
+      "description": "Assistant for a designer: changes how the app looks, decides the code itself",
+      "mode": "all",
+    },
+    "build": { "disabled": true },
+    "plan": { "disabled": true },
+    "general": { "disabled": true },
+    "explore": { "disabled": true },
+  },
+}
