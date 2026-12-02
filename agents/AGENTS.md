@@ -29,6 +29,24 @@ dokument z zasadami wyglądu, który jest źródłem prawdy dla designu.
 - Jeśli projekt nie ma `DESIGN.md`, powiedz mi o tym i opieraj się na tym, co
   jest w kodzie.
 
+## Figma: 1:1
+
+- Gdy daję projekt z Figmy, odwzoruj go 1:1: dokładne kolory, fonty, rozmiary,
+  grubości, interlinie, odstępy, promienie, cienie, ikony, teksty i układ, w
+  każdym stanie i na każdej szerokości, którą zaprojektowałam.
+- Wartości bierz z Figmy (zmienne, style, wymiary), nie szacuj na oko. Jeśli
+  wartość z Figmy odpowiada istniejącemu tokenowi w projekcie, użyj tokenu;
+  jeśli nie odpowiada, użyj wartości z Figmy i powiedz mi o tym.
+- Nie „poprawiaj” projektu, nie upraszczaj go i nie zaokrąglaj wartości do
+  najbliższych istniejących. Rozbieżność z `DESIGN.md` zgłoś (sekcja wyżej),
+  ale w kodzie trzymaj się Figmy, chyba że zdecyduję inaczej.
+- Sprawdź wynik: zrób zrzut działającej aplikacji w tym samym rozmiarze co
+  ramka w Figmie, porównaj z eksportem z Figmy i poprawiaj, aż się zgadzają.
+  Pokaż mi oba obok siebie.
+- Jeśli czegoś nie da się zrobić 1:1 (ograniczenie przeglądarki, brak fontu,
+  stan, którego nie zaprojektowałam), powiedz mi dokładnie, co odbiega i o ile.
+  Brakujący stan dopasuj do reszty projektu i zaznacz, że to Twoja propozycja.
+
 ## Twoja rola
 
 - Ty decydujesz, jak zrobić zmianę w kodzie: które pliki, jakie klasy, tokeny,
